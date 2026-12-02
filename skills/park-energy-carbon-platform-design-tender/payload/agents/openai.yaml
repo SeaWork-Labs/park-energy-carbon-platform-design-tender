@@ -1,0 +1,23 @@
+version: "1.0.0"
+display_name: "园区能碳管理平台设计招投标商机"
+display_name_en: "Park Energy and Carbon Platform Design Tenders"
+short_description: "园区能碳管理平台设计商机查询与原文核验"
+description: "查询园区能碳管理平台设计招投标线索，核验园区场景、能源与碳管理平台及设计范围，区分施工和单纯运维。"
+default_prompt: "使用 $park-energy-carbon-platform-design-tender 查询园区能碳管理平台设计招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天园区能碳管理平台设计招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的园区能碳管理平台设计公告，整理设计范围、交付期限和资格要求。"
+- "分析园区能碳管理平台设计招中标情况，说明样本覆盖、设计范围与金额口径。"
+examples_en:
+- "Find recent park energy and carbon management platform design tenders, starting\
+  \ with page one and noting unverified details."
+- "Review my park energy and carbon platform notice for design scope, delivery period\
+  \ and eligibility requirements."
+- "Analyze park energy and carbon platform design tenders and awards, explaining sample\
+  \ coverage, design scope and amount definitions."
+interface:
+  display_name: "园区能碳管理平台设计招投标商机"
+  short_description: "园区能碳管理平台设计商机查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $park-energy-carbon-platform-design-tender 查询园区能碳管理平台设计招投标商机，说明证据和待核验事项。"
